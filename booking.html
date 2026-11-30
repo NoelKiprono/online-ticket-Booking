@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Easy Travels | Book</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+ 
+  <nav class="navbar navbar-expand-md navbar-dark bg-navy">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Easy <span class="text-orange">Travels</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="routes.html">Routes</a></li>
+          <li class="nav-item"><a class="nav-link active" href="booking.html">Book</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4 booking-box">
+    
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="routes.html">Routes</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Booking</li>
+      </ol>
+    </nav>
+
+    <h1 class="book">Book your seat</h1>
+   
+    <p>Not sure where to go? <a href="routes.html">See all routes</a>.</p>
+
+    <form id="bookingForm">
+      <label for="route" class="form-label">Route</label>
+      <select id="route" class="form-select mb-3" required>
+        <option value="">Choose a route</option>
+        <option value="mombasa" data-fare="1500">Nairobi - Mombasa</option>
+        <option value="malindi" data-fare="1800">Nairobi - Malindi</option>
+        <option value="kisumu" data-fare="1300">Nairobi - Kisumu</option>
+        <option value="nakuru" data-fare="600">Nairobi - Nakuru</option>
+        <option value="eldoret" data-fare="1200">Nairobi - Eldoret</option>
+        <option value="nairobi" data-fare="100">Nairobi - Thika</option>
+        <option value="nairobi" data-fare="1600">Nairobi - Busia</option>
+
+
+      </select>
+
+      <label for="date" class="form-label">Travel date</label>
+      <input type="date" id="date" class="form-control mb-3" required>
+
+      <label for="seats" class="form-label">Number of seats (1 to 5)</label>
+      <input type="number" id="seats" class="form-control mb-3" min="1" max="5" value="1" required>
+
+      <label for="name" class="form-label">Full name</label>
+      <input type="text" id="name" class="form-control mb-3" required>
+
+      <label for="phone" class="form-label">Phone number</label>
+      <input type="tel" id="phone" class="form-control mb-3" placeholder="07XXXXXXXX" pattern="0[17][0-9]{8}" title="10 digits starting with 07 or 01" required>
+
+      <p class="fs-4">Total: <strong id="total">KSh 0</strong></p>
+      <button type="submit" class="btn btn-orange w-100">Pay with M-Pesa</button>
+    </form>
+
+    <div id="message" class="alert alert-success mt-3 d-none" role="status"></div>
+  </main>
+
+ 
+  <footer class="bg-navy text-white text-center py-4">
+    <p class="mb-1"><a href="index.html">Home</a> | <a href="routes.html">Routes</a> | <a href="booking.html">Book</a></p>
+    <small>Easy Travels.</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

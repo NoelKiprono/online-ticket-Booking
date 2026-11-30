@@ -1,0 +1,58 @@
+/* Colours: navy, white and orange */
+:root {
+  --navy: #1b7434;
+  --orange: #f57c00;
+}
+
+/* Keeps the footer at the bottom of short pages */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main { flex: 1; }
+
+.bg-navy { background-color: var(--navy); }
+.text-orange { color: var(--orange); }
+
+.btn-orange,
+.btn-orange:hover {
+  background-color: var(--orange);
+  color: #000;
+}
+
+.btn-orange:hover { filter: brightness(0.9); }
+
+.hero {
+  background-color: var(--navy);
+  border-top: 4px solid var(--orange);
+  padding: 60px 0;
+}
+
+h1, h2, h3 { color: var(--navy); }
+.hero h1 { color: #fff; }
+
+footer a { color: #fff; }
+
+.booking-box { max-width: 600px; }
+
+.book{
+  color: rgb(16, 15, 15); 
+  font-weight: bold;
+}
+
+
+.list-group-item-action:hover
+ {
+  background-color: var(--orange);
+  color: #000;
+}
+
+.list-group-item-action{
+  font-weight: bold;
+}
+
+.h4 {
+     font-weight: bold;
+}
