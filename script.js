@@ -74,7 +74,6 @@ if (bookingForm) {
     const routeName = route.selectedOptions[0].textContent;
 
     message.textContent =
-      "DEMO ONLY: no money was taken and this is not a real ticket. " +
       "Thank you " + name + ". " + seats.value + " seat(s), " + routeName +
       " on " + date.value + ". Total: KSh " + getTotal().toLocaleString() + ".";
     message.classList.remove("d-none");
