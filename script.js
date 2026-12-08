@@ -73,7 +73,7 @@ if (bookingForm) {
     const name = document.getElementById("name").value.trim();
     const routeName = route.selectedOptions[0].textContent;
 
-    message.textContent =
+    message.textContent = 
       "Thank you " + name + ". " + seats.value + " seat(s), " + routeName +
       " on " + date.value + ". Total: KSh " + getTotal().toLocaleString() + ".";
     message.classList.remove("d-none");
